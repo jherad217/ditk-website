@@ -149,7 +149,7 @@ p { margin: 0 0 1em; }
   min-height: min(100svh, 900px);
   display: grid; align-items: end;
   color: #fff;
-  background: var(--sea) url("../img/hero.jpg") center 35% / cover no-repeat;
+  background: #120d0b url("../img/archiv/260815___schlosspark_open_air_2026.jpg") center 40% / cover no-repeat;
   isolation: isolate;
 }
 .hero::before {
@@ -468,3 +468,49 @@ dialog[open] { animation: pop .22s ease; }
 .gig-empty { background: var(--sand); border-radius: var(--radius); padding: 1.25rem 1.4rem; color: var(--ink-2); }
 .gigs-cal-hint { color: var(--muted); font-size: .95rem; }
 .load-error { grid-column: 1 / -1; color: var(--muted); background: var(--sand-2); padding: 1rem 1.25rem; border-radius: var(--radius); }
+
+/* ---------- Ergänzungen: mehr anzeigen, Alben, Teaser, Linke Saiten ---------- */
+.card-body p, .video p, .gig p, .member-dialog .txt p { white-space: pre-line; }
+.btn-outline { border-color: var(--ink); color: var(--ink); background: transparent; }
+.btn-outline:hover { background: var(--ink); color: #fff; }
+.more-wrap { display: flex; justify-content: center; margin-top: 2rem; }
+.album + .album, .album + .more-wrap + .album { margin-top: 3rem; }
+.album-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin-bottom: 1rem; border-bottom: 2px solid var(--sand-2); padding-bottom: .5rem; }
+.album-head h3 { margin: 0; font-size: 1.5rem; text-transform: uppercase; }
+.album-count { color: var(--muted); font-size: .9rem; white-space: nowrap; }
+.album .more-wrap { margin-top: 1rem; justify-content: flex-start; }
+.albums > .more-wrap { margin-top: 3rem; }
+[hidden] { display: none !important; }
+
+.teaser {
+  margin-top: 3rem; display: grid; grid-template-columns: 280px 1fr; gap: 0; align-items: stretch;
+  background: var(--paper); border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow);
+  color: var(--ink); text-decoration: none; transition: transform .2s ease, box-shadow .2s ease;
+}
+.section-alt .teaser { background: var(--sand); box-shadow: none; }
+.teaser:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); color: var(--ink); }
+.teaser img { width: 100%; height: 100%; object-fit: cover; min-height: 220px; }
+.teaser > div { padding: clamp(1.5rem, 4vw, 2.25rem); }
+.teaser h3 { font-size: 1.7rem; text-transform: uppercase; }
+.teaser p { color: var(--ink-2); }
+.teaser-link { font-weight: 700; color: var(--accent-dark); }
+@media (max-width: 680px) { .teaser { grid-template-columns: 1fr; } .teaser img { aspect-ratio: 16/9; min-height: 0; } }
+
+.member-dialog .txt .btn { margin-top: .5rem; }
+
+.page-hero { padding-block: calc(var(--header-h) + 3.5rem) 3rem; background: var(--ink); color: #fff; }
+.page-hero h1 { font-size: clamp(2.6rem, 7vw, 4.5rem); text-transform: uppercase; line-height: .95; }
+.page-hero h1 em { font-style: normal; color: var(--accent); }
+.page-hero .lead { max-width: 60ch; color: rgba(255,255,255,.8); font-size: 1.15rem; }
+.intro-text { max-width: 70ch; }
+.intro-text p { color: var(--ink-2); }
+.intro-text .sig { font-weight: 700; color: var(--ink); }
+.inst-group { margin-top: 3.5rem; }
+.inst-group h2 { font-size: clamp(1.6rem, 3.5vw, 2.2rem); border-bottom: 2px solid var(--sand-2); padding-bottom: .4rem; margin-bottom: 1.5rem; }
+.inst-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 1.5rem; }
+.inst-img { border: 0; padding: 0; cursor: zoom-in; display: block; width: 100%; background: var(--sand-2); }
+.inst .card-media { aspect-ratio: 4/3; }
+.inst .card-body p { font-size: .97rem; }
+@media (max-width: 720px) {
+  .hero::before { background: linear-gradient(0deg, rgba(20,16,12,.92) 0%, rgba(20,16,12,.6) 55%, rgba(20,16,12,.35) 100%); }
+}

@@ -13,7 +13,8 @@ content:
     list: true
     fields:
       - { name: titel, label: Überschrift, type: string, required: true }
-      - { name: datum, label: Datum, type: date, required: true }
+      - { name: datum, label: Datum, type: date, required: true, description: "Bestimmt die Reihenfolge. Angezeigt wird Monat und Jahr." }
+      - { name: datum_text, label: "Datum-Anzeige (optional)", type: string, description: "Nur ausfüllen, wenn statt Monat/Jahr etwas anderes stehen soll, z. B. „Sommer 2023“." }
       - { name: text, label: Text, type: text, description: "Eine Leerzeile beginnt einen neuen Absatz." }
       - { name: bild, label: Bild, type: image, description: "Optional. Ohne Bild erscheint ein Notensymbol." }
       - { name: bild_text, label: "Bildbeschreibung (für Blinde & Suchmaschinen)", type: string }
@@ -50,6 +51,7 @@ content:
     list: true
     fields:
       - { name: bild, label: Bild, type: image, required: true }
+      - { name: album, label: "Album (z. B. Arturo Okt. 2026)", type: string, required: true, description: "Fotos mit gleichem Albumnamen werden zusammen angezeigt. Neue Alben oben in der Liste einfügen." }
       - { name: beschreibung, label: Beschreibung, type: string }
       - name: groesse
         label: Größe in der Galerie
@@ -68,3 +70,19 @@ content:
       - { name: instrument, label: Instrument, type: string }
       - { name: bild, label: "Foto (am besten hochkant)", type: image }
       - { name: text, label: "Über die Person", type: text }
+      - { name: link, label: "Link für „Mehr erfahren“ (optional)", type: string }
+
+  - name: linke-saiten
+    label: Linke Saiten (Instrumente)
+    type: file
+    path: content/linke-saiten.json
+    list: true
+    fields:
+      - name: kategorie
+        label: Kategorie
+        type: select
+        options:
+          values: [E-Gitarren, Lapsteels, Akustisches, E-Bässe, In Arbeit / in Planung]
+      - { name: name, label: Name, type: string, required: true }
+      - { name: bild, label: Foto, type: image }
+      - { name: text, label: Beschreibung, type: text }

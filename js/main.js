@@ -63,7 +63,7 @@
           '<svg aria-hidden="true"><use href="' + icon + '"/></svg>' +
         '</button>' +
         '<span class="title">' + (box.dataset.title || '') + '</span>' +
-        '<small>Mit dem Klick wird ein Inhalt von ' + provider + ' geladen. Dabei werden Daten an Google übertragen. ' +
+        '<small>Mit dem Klick wird ein Video von ' + provider + ' geladen. Dabei werden Daten an Google übertragen. ' +
         '<a href="datenschutz.html#externe-inhalte">Mehr erfahren</a></small>' +
       '</div>';
 
@@ -91,6 +91,11 @@
     txt.appendChild(el('p', 'card-meta', m.instrument));
     txt.appendChild(el('h3', '', m.name));
     paragraphs(m.text).forEach(p => txt.appendChild(p));
+    if (m.link) {
+      const a = el('a', 'btn btn-primary', 'Mehr erfahren →');
+      a.href = m.link;
+      txt.appendChild(a);
+    }
     memberDialog.showModal();
   }
 
@@ -132,7 +137,7 @@
         : '';
       const subject = f.get('topic') + (date ? ' am ' + date : '') + ' – ' + f.get('name');
       const body = f.get('message') + '\n\n' + (date ? 'Datum: ' + date + '\n' : '') + 'Viele Grüße\n' + f.get('name');
-      window.location.href = 'mailto:contact.ditk@gmail.com?subject=' + encodeURIComponent(subject) +
+      window.location.href = 'mailto:ditk.kontakt@gmail.com?subject=' + encodeURIComponent(subject) +
         '&body=' + encodeURIComponent(body);
     });
   }
@@ -167,6 +172,23 @@
     return i;
   }
 
+  // Zeigt nur die ersten `n` Kinder und einen Button für den Rest
+  function showMore(box, n, label) {
+    const items = Array.from(box.children);
+    if (items.length <= n) return;
+    items.slice(n).forEach(x => { x.hidden = true; });
+    const wrap = el('div', 'more-wrap');
+    const btn = el('button', 'btn btn-outline', label + ' (' + (items.length - n) + ')');
+    btn.type = 'button';
+    btn.addEventListener('click', () => {
+      items.slice(n).forEach(x => { x.hidden = false; });
+      initReveal(box);
+      wrap.remove();
+    });
+    wrap.appendChild(btn);
+    box.after(wrap);
+  }
+
   const renderers = {
     news(list, box) {
       list.slice().sort((a, b) => String(b.datum).localeCompare(String(a.datum))).forEach(n => {
@@ -179,7 +201,8 @@
         }
         const body = el('div', 'card-body');
         const d = parseDate(n.datum);
-        if (d) body.appendChild(el('span', 'card-meta', fmtMonth(d)));
+        if (n.datum_text) body.appendChild(el('span', 'card-meta', n.datum_text));
+        else if (d) body.appendChild(el('span', 'card-meta', fmtMonth(d)));
         body.appendChild(el('h3', '', n.titel));
         paragraphs(n.text).forEach(p => body.appendChild(p));
         if (n.link) {
@@ -191,6 +214,7 @@
         card.appendChild(body);
         box.appendChild(card);
       });
+      showMore(box, 6, 'Ältere News anzeigen');
     },
 
     band(list, box) {
@@ -223,6 +247,7 @@
         box.appendChild(art);
       });
       initEmbeds(box);
+      showMore(box, 4, 'Weitere Videos anzeigen');
     },
 
     termine(list, box) {
@@ -253,18 +278,75 @@
 
     galerie(list, box) {
       galleryItems = list.filter(g => g.bild);
+      const albums = [];
       galleryItems.forEach((g, i) => {
-        const b = el('button');
-        b.type = 'button';
-        if (g.groesse === 'groß') b.className = 'wide tall';
-        if (g.groesse === 'breit') b.className = 'wide';
-        b.setAttribute('aria-label', 'Bild vergrößern: ' + (g.beschreibung || ''));
-        b.appendChild(img(g.bild, g.beschreibung));
-        b.addEventListener('click', () => {
-          if (!lightbox || typeof lightbox.showModal !== 'function') return;
-          showImage(i); lightbox.showModal();
+        const name = g.album || 'Weitere Fotos';
+        let a = albums.find(x => x.name === name);
+        if (!a) { a = { name, items: [] }; albums.push(a); }
+        a.items.push([g, i]);
+      });
+      albums.forEach((a, ai) => {
+        const sec = el('section', 'album reveal');
+        const head = el('div', 'album-head');
+        head.appendChild(el('h3', '', a.name));
+        head.appendChild(el('span', 'album-count', a.items.length + (a.items.length === 1 ? ' Foto' : ' Fotos')));
+        sec.appendChild(head);
+        const grid = el('div', 'gallery');
+        a.items.forEach(([g, i]) => {
+          const b = el('button');
+          b.type = 'button';
+          if (g.groesse === 'groß') b.className = 'wide tall';
+          if (g.groesse === 'breit') b.className = 'wide';
+          b.setAttribute('aria-label', 'Bild vergrößern: ' + (g.beschreibung || a.name));
+          b.appendChild(img(g.bild, g.beschreibung || a.name));
+          b.addEventListener('click', () => {
+            if (!lightbox || typeof lightbox.showModal !== 'function') return;
+            showImage(i); lightbox.showModal();
+          });
+          grid.appendChild(b);
         });
-        box.appendChild(b);
+        sec.appendChild(grid);
+        box.appendChild(sec);
+        showMore(grid, 8, 'Alle Fotos anzeigen');
+      });
+      showMore(box, 4, 'Ältere Alben anzeigen');
+    },
+
+    'linke-saiten'(list, box) {
+      const groups = [];
+      list.forEach(it => {
+        const k = it.kategorie || 'Sonstiges';
+        let g = groups.find(x => x.name === k);
+        if (!g) { g = { name: k, items: [] }; groups.push(g); }
+        g.items.push(it);
+      });
+      galleryItems = list.filter(x => x.bild).map(x => ({ bild: x.bild, beschreibung: x.name }));
+      groups.forEach(g => {
+        const sec = el('section', 'inst-group');
+        sec.appendChild(el('h2', '', g.name));
+        const grid = el('div', 'inst-grid');
+        g.items.forEach(it => {
+          const card = el('article', 'card inst reveal');
+          if (it.bild) {
+            const b = el('button', 'inst-img');
+            b.type = 'button';
+            b.setAttribute('aria-label', 'Bild vergrößern: ' + it.name);
+            b.appendChild(img(it.bild, it.name, 'card-media'));
+            const idx = galleryItems.findIndex(x => x.bild === it.bild);
+            b.addEventListener('click', () => {
+              if (!lightbox || typeof lightbox.showModal !== 'function') return;
+              showImage(idx); lightbox.showModal();
+            });
+            card.appendChild(b);
+          }
+          const body = el('div', 'card-body');
+          body.appendChild(el('h3', '', it.name));
+          paragraphs(it.text).forEach(p => body.appendChild(p));
+          card.appendChild(body);
+          grid.appendChild(card);
+        });
+        sec.appendChild(grid);
+        box.appendChild(sec);
       });
     }
   };

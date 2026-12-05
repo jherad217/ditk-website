@@ -1,20 +1,92 @@
 [
   {
-    "titel": "Mehr Meer",
-    "youtube": "https://www.youtube.com/watch?v=o2qbBCuGDnw",
-    "info": "Eigener Song · Live in Laboe",
-    "text": "Noch ein eigener Song, ebenfalls aufgenommen beim Bootsgig in Laboe. Viel Spaß damit!"
+    "titel": "Attention",
+    "youtube": "https://www.youtube.com/watch?v=PgH-4kqbGPw",
+    "info": "Live · 2. Musikfest im Schlosspark 2025",
+    "text": "„Attention“ ist einer unserer neueren Songs, den wir beim Musikfest im Schlosspark Probsteierhagen im Programm hatten."
   },
   {
-    "titel": "Herz am Strand",
-    "youtube": "https://www.youtube.com/watch?v=uAxvOBkwK68",
-    "info": "Eigener Song · Live in Laboe",
-    "text": "Ein wunderschöner Abend in Laboe und unser erster Gig seit eineinhalb Jahren: Wetter, Publikum und Stimmung passten, und dazu gab es einen fantastischen Sonnenuntergang als Kulisse."
+    "titel": "The Road",
+    "youtube": "https://www.youtube.com/watch?v=boyr4Dqwddg",
+    "info": "Live · 2. Musikfest im Schlosspark 2025",
+    "text": "An einem schönen Sommertag im August, der in eine laue Sommernacht überging, fand unter Beteiligung vieler Musiker wieder das Musikfest im Schlosspark Probsteierhagen statt. Wir waren unter anderem mit unserem Song „The Road“ dabei."
+  },
+  {
+    "titel": "Kieler Woche 2025",
+    "youtube": "https://www.youtube.com/watch?v=glp15G_zTlg",
+    "info": "Live · Secret Stage",
+    "text": "Wir haben endlich mal auf der Kieler Woche gespielt, und das gleich zweimal! Wir hatten sehr viel Spaß und auch jeweils Glück mit dem Wetter. Sportlich waren die Umbaupausen mit nur einer halben Stunde für Abbau der vorherigen Band und Aufbau."
+  },
+  {
+    "titel": "Live Demo 2025 Nr. 1 – Cover",
+    "youtube": "https://www.youtube.com/watch?v=zKb9efXjI_4",
+    "info": "Ausschnitte aus 10 Jahren",
+    "text": "Ausschnitte von unseren Live-Auftritten mit den Coversongs der letzten zehn Jahre: Beast of Burden, Bad Case of Loving You, Purple Rain, Rebel Yell, It's Raining Men, Black Night, Heavy Cross, Sweet Child o' Mine, Ex's & Oh's, Zombie und With a Little Help from My Friends."
+  },
+  {
+    "titel": "Live Demo 2025 Nr. 2 – eigene Songs",
+    "youtube": "https://www.youtube.com/watch?v=JfSmrfNByqc",
+    "info": "Ausschnitte aus ca. 5 Jahren",
+    "text": "Ausschnitte von unseren Live-Gigs mit eigenen Songs: Hello, Hello, Welcome to the Show, Stop Stop, Tanz weiter, Attention, Wo bleibst du, Mehr Meer, Out of the Rain, Forgotten Song, Ketchup und zwei verschiedene, improvisierte Outros von „Tanz weiter“ – immer wieder anders."
+  },
+  {
+    "titel": "Stop Stop",
+    "youtube": "https://www.youtube.com/watch?v=nCpCyGmjzJw",
+    "info": "Live-Premiere · Schlosspark 2024",
+    "text": "Die Live-Premiere unseres Songs „Stop Stop“ beim 1. Musikfest im Schlosspark Probsteierhagen am 20. Juli 2024. In dieser großartigen Location haben wir bei bestem Wetter zum ersten Mal (bis auf eine Ausnahme) eine Stunde lang nur eigene Songs gespielt. Auch das kam gut an – für uns ein Experiment und eine neue Erfahrung!"
+  },
+  {
+    "titel": "Straßensperrung",
+    "youtube": "https://www.youtube.com/watch?v=lStwRCggq7I",
+    "info": "Musikvideo",
+    "text": "Diesen Song haben wir schon sehr lange im Repertoire: Die erste Version ist wohl von 2010, die Erweiterung um Chorus und Outro von 2020. Der Text ist Anke eingefallen, als die Straße vor ihrer Haustür tatsächlich komplett gesperrt war und wir während der Probe gejammt haben.\n\nJürgen hat tricktechnisch alles gegeben: Richard (mit einigen seiner meist selbst gebauten Bässe) und Anke erscheinen per Greenscreen, und die Straßenabsperrung vor unserem dänischen Ferienhaus ist auch aus dem PC. Wir sind aber (noch) echt!"
+  },
+  {
+    "titel": "Nein, bin ich nicht (Karola's Song)",
+    "youtube": "https://www.youtube.com/watch?v=qQLDk1lrYXs",
+    "info": "Musikvideo",
+    "text": "Das alte Thema: Was ist wirklich wichtig im Leben? Die wunderschönen Grafiken sind wieder mal von Jürgen Winkler, Angelas Bruder, der auch die Filmaufnahmen, die Regie und das zeitaufwändige Schneiden übernommen hat. Vielen Dank nochmal dafür!"
+  },
+  {
+    "titel": "Come a little closer",
+    "youtube": "https://www.youtube.com/watch?v=EyTasQPt6-E",
+    "info": "Musikvideo · Sommerhit 2023",
+    "text": "Unser „Sommerhit 2023“, entstanden im Dänemark-Bandurlaub. Das Thema: Party am Strand, gute Musik, und da ist jemand, den man sehr interessant findet … aber wie spricht man die Person an?"
+  },
+  {
+    "titel": "Out of the Rain",
+    "youtube": "https://www.youtube.com/watch?v=Ny-j_UWqGOQ",
+    "info": "Musikvideo · 2023",
+    "text": "Entstanden 2021 im Bandurlaub in Dänemark: Als wir losfuhren, war das Wetter zu Hause eher mittelmäßig (Regen), in Dänemark wurden wir mit Sonnenschein empfangen. 2023 haben wir dort das Musikvideo dazu gedreht."
+  },
+  {
+    "titel": "Tanz weiter",
+    "youtube": "https://www.youtube.com/watch?v=ZYtvdFmE_54",
+    "info": "Live-Premiere · Liliental 2023",
+    "text": "Premiere unseres Songs „Tanz weiter“ live in Liliental am 11.03.2023. Anke hat diesen Song für ihre Schwester geschrieben, die sich immer um alle(s) kümmert und es selbst im Urlaub nicht schafft, abzuschalten … Tanz weiter!"
+  },
+  {
+    "titel": "Mehr Meer",
+    "youtube": "https://www.youtube.com/watch?v=GOk4D1BxHIE",
+    "info": "Musikvideo",
+    "text": "Der Song ist schon in unserem Bandurlaub 2017 entstanden, das Video dazu endlich im Bandurlaub 2021. Vielen Dank an Jürgen für das Schneiden des Films – das kostet sooo viel Zeit!"
   },
   {
     "titel": "Ketchup saves it all",
     "youtube": "https://www.youtube.com/watch?v=cwq8l28Ydo0",
-    "info": "Eigener Song · 2019",
-    "text": "Unser Beitrag zu allen Kochsendungen, für alle Sterneköche und Feinschmecker dieser Welt."
+    "info": "Eigener Song",
+    "text": "Unser Beitrag zu allen Kochsendungen und für alle Sterneköche und Feinschmecker dieser Welt."
+  },
+  {
+    "titel": "Herz am Strand",
+    "youtube": "https://www.youtube.com/watch?v=uAxvOBkwK68",
+    "info": "Live · Laboe",
+    "text": "Ein wunderschöner Abend in Laboe, unser erster Gig seit eineinhalb Jahren: Alles passte, das Wetter, das Publikum, die Stimmung und der fantastische Sonnenuntergang als Hintergrund!"
+  },
+  {
+    "titel": "Live Demo DitK",
+    "youtube": "https://www.youtube.com/watch?v=lnSSEfbEUw4",
+    "info": "Live-Ausschnitte",
+    "text": "Hier könnt ihr uns bei verschiedenen Gigs live erleben. Rock on!"
   }
 ]

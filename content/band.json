@@ -2,31 +2,36 @@
   {
     "name": "Angela Maaß",
     "instrument": "Keyboard",
-    "bild": "img/angela_maass.jpg",
-    "text": "Angela hat ursprünglich Gitarre gespielt und mit dem Keyboard angefangen, weil bei uns damals schon drei Leute Bass bzw. Gitarre gespielt haben. Sie ist mit viel Engagement und Spaß dabei und hat auch längere Zeit Klavierunterricht genommen.\n\nZusammen mit unserem Drummer Ralf Otto spielt sie außerdem bei „Wir können auch anders“."
+    "bild": "img/archiv/about_amb.jpg",
+    "text": "Zuständig für die schwarz-weißen Tasten und Soundteppiche.\n\nAngela hat ursprünglich Gitarre gespielt und mit dem Keyboard angefangen, weil damals schon drei Leute in der Band Bass bzw. Gitarre gespielt haben.",
+    "link": ""
   },
   {
     "name": "Anke Tiemann",
     "instrument": "Gesang, Saxophon & mehr",
-    "bild": "img/anke_tiemann.jpg",
-    "text": "Anke ist, einfach gesagt, sehr musikalisch! Sie spielt Gitarre, verschiedene Saxophone und Blockflöte, raschelt, klopft und schüttelt alles Mögliche im Takt und kann auch auf dem Keyboard dudeln. Vor allem aber kann sie toll singen!"
+    "bild": "img/archiv/about_atb.jpg",
+    "text": "Toller Gesang, sehr kreativ – ein großer Teil der eigenen Songs stammt aus ihrer Feder.\n\nAußerdem spielt sie Gitarre, verschiedene Saxophone und Blockflöte und raschelt, klopft und schüttelt alles Mögliche im Takt.",
+    "link": ""
   },
   {
     "name": "Ralf Klaudat",
-    "instrument": "Gitarre",
-    "bild": "img/ralf_klaudat.jpg",
-    "text": "Mehr über Ralf gibt es hier bald zu lesen."
+    "instrument": "Gitarre & Technik",
+    "bild": "img/archiv/about_rkb.jpg",
+    "text": "Treibende Riffs und schwebende Töne. Sorgt für den guten Sound auf der Bühne und im Studio.",
+    "link": ""
   },
   {
     "name": "Ralf Otto",
     "instrument": "Schlagzeug",
-    "bild": "img/ralf_otto.jpg",
-    "text": "Ralf hatte als Jugendlicher mal Schlagzeugunterricht und ist erst über „Wir können auch anders“, eine Veranstaltung der Stadt Kiel für und mit ihren Angestellten, wieder auf den Geschmack gekommen.\n\nMittlerweile spielt er dort in zwei Formationen und natürlich einmal pro Woche bei DitK!"
+    "bild": "img/archiv/about_rob.jpg",
+    "text": "Findet zu jedem Song den passenden Beat.\n\nAußer bei DitK spielt er auch bei „Wir können auch anders“, einer Veranstaltung der Stadt Kiel für und mit ihren Angestellten.",
+    "link": ""
   },
   {
     "name": "Richard Maaß",
     "instrument": "Bass",
-    "bild": "img/richard_maass.jpg",
-    "text": "Richard ist von Anfang an dabei! Er hat bei DitK mit der Gitarre angefangen und sich dann, als Frank eingestiegen ist, mit ihm am Bass abgewechselt. Inzwischen hat er sich ganz auf den Bass konzentriert."
+    "bild": "img/archiv/about_rmb.jpg",
+    "text": "Rifflieferant für eigene Songs und Meister der tiefen Töne auf selbstgebauten Instrumenten. Organisationstalent!\n\nRichard ist von Anfang an dabei. Seine selbstgebauten Instrumente stellt er auf der Seite „Linke Saiten“ vor.",
+    "link": "linke-saiten.html"
   }
 ]

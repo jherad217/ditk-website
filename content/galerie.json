@@ -1,42 +1,866 @@
 [
   {
-    "bild": "img/band.jpg",
-    "beschreibung": "Die Band vor einer Backsteinwand",
-    "groesse": "groß"
-  },
-  {
-    "bild": "img/anke_tiemann_wide.jpg",
-    "beschreibung": "Anke mit Saxophon in den Dünen",
+    "bild": "img/archiv/261024___arturo_01.jpg",
+    "album": "Arturo (Okt. 2026)",
+    "beschreibung": "Arturo (Okt. 2026)",
     "groesse": "normal"
   },
   {
-    "bild": "img/sand.jpg",
-    "beschreibung": "DitK im Sand",
+    "bild": "img/archiv/261024___arturo_02.jpg",
+    "album": "Arturo (Okt. 2026)",
+    "beschreibung": "Arturo (Okt. 2026)",
     "groesse": "normal"
   },
   {
-    "bild": "img/ralf_otto_wide.jpg",
-    "beschreibung": "Ralf am Schlagzeug",
+    "bild": "img/archiv/261024___arturo_03.jpg",
+    "album": "Arturo (Okt. 2026)",
+    "beschreibung": "Arturo (Okt. 2026)",
     "groesse": "normal"
   },
   {
-    "bild": "img/angela_maass_wide.jpg",
-    "beschreibung": "Angela am Keyboard",
+    "bild": "img/archiv/261024___arturo_04.jpg",
+    "album": "Arturo (Okt. 2026)",
+    "beschreibung": "Arturo (Okt. 2026)",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/261024___arturo_05.jpg",
+    "album": "Arturo (Okt. 2026)",
+    "beschreibung": "Arturo (Okt. 2026)",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/261024___arturo_06.jpg",
+    "album": "Arturo (Okt. 2026)",
+    "beschreibung": "Arturo (Okt. 2026)",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/261024___arturo_07.jpg",
+    "album": "Arturo (Okt. 2026)",
+    "beschreibung": "Arturo (Okt. 2026)",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/261024___arturo_08.jpg",
+    "album": "Arturo (Okt. 2026)",
+    "beschreibung": "Arturo (Okt. 2026)",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/261024___arturo_09.jpg",
+    "album": "Arturo (Okt. 2026)",
+    "beschreibung": "Arturo (Okt. 2026)",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/261024___arturo_10.jpg",
+    "album": "Arturo (Okt. 2026)",
+    "beschreibung": "Arturo (Okt. 2026)",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/261024___arturo_11.jpg",
+    "album": "Arturo (Okt. 2026)",
+    "beschreibung": "Arturo (Okt. 2026)",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/261024___arturo_12.jpg",
+    "album": "Arturo (Okt. 2026)",
+    "beschreibung": "Arturo (Okt. 2026)",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/260815___schlosspark_open_air_2026.jpg",
+    "album": "3. Schlosspark Open Air 2026",
+    "beschreibung": "3. Schlosspark Open Air 2026",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/260815b___schlosspark_open_air_2026.jpg",
+    "album": "3. Schlosspark Open Air 2026",
+    "beschreibung": "3. Schlosspark Open Air 2026",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/260815c___schlosspark_open_air_2026.jpg",
+    "album": "3. Schlosspark Open Air 2026",
+    "beschreibung": "3. Schlosspark Open Air 2026",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/260815d___schlosspark_open_air_2026.jpg",
+    "album": "3. Schlosspark Open Air 2026",
+    "beschreibung": "3. Schlosspark Open Air 2026",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/260815e___schlosspark_open_air_2026.jpg",
+    "album": "3. Schlosspark Open Air 2026",
+    "beschreibung": "3. Schlosspark Open Air 2026",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/260815f___schlosspark_open_air_2026.jpg",
+    "album": "3. Schlosspark Open Air 2026",
+    "beschreibung": "3. Schlosspark Open Air 2026",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/260815g___schlosspark_open_air_2026.jpg",
+    "album": "3. Schlosspark Open Air 2026",
+    "beschreibung": "3. Schlosspark Open Air 2026",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/260815h___schlosspark_open_air_2026.jpg",
+    "album": "3. Schlosspark Open Air 2026",
+    "beschreibung": "3. Schlosspark Open Air 2026",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/260815i___schlosspark_open_air_2026.jpg",
+    "album": "3. Schlosspark Open Air 2026",
+    "beschreibung": "3. Schlosspark Open Air 2026",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/260815j___schlosspark_open_air_2026.jpg",
+    "album": "3. Schlosspark Open Air 2026",
+    "beschreibung": "3. Schlosspark Open Air 2026",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/260815k___schlosspark_open_air_2026.jpg",
+    "album": "3. Schlosspark Open Air 2026",
+    "beschreibung": "3. Schlosspark Open Air 2026",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/260815l___schlosspark_open_air_2026.jpg",
+    "album": "3. Schlosspark Open Air 2026",
+    "beschreibung": "3. Schlosspark Open Air 2026",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/260815m___schlosspark_open_air_2026.jpg",
+    "album": "3. Schlosspark Open Air 2026",
+    "beschreibung": "3. Schlosspark Open Air 2026",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/260815n___schlosspark_open_air_2026.jpg",
+    "album": "3. Schlosspark Open Air 2026",
+    "beschreibung": "3. Schlosspark Open Air 2026",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/260815o___schlosspark_open_air_2026.jpg",
+    "album": "3. Schlosspark Open Air 2026",
+    "beschreibung": "3. Schlosspark Open Air 2026",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/260815p___schlosspark_open_air_2026.jpg",
+    "album": "3. Schlosspark Open Air 2026",
+    "beschreibung": "3. Schlosspark Open Air 2026",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/260815q___schlosspark_open_air_2026.jpg",
+    "album": "3. Schlosspark Open Air 2026",
+    "beschreibung": "3. Schlosspark Open Air 2026",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/260815r___schlosspark_open_air_2026.jpg",
+    "album": "3. Schlosspark Open Air 2026",
+    "beschreibung": "3. Schlosspark Open Air 2026",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/260815s___schlosspark_open_air_2026.jpg",
+    "album": "3. Schlosspark Open Air 2026",
+    "beschreibung": "3. Schlosspark Open Air 2026",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/260815t___schlosspark_open_air_2026.jpg",
+    "album": "3. Schlosspark Open Air 2026",
+    "beschreibung": "3. Schlosspark Open Air 2026",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/260815u___schlosspark_open_air_2026.jpg",
+    "album": "3. Schlosspark Open Air 2026",
+    "beschreibung": "3. Schlosspark Open Air 2026",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/260815v___schlosspark_open_air_2026.jpg",
+    "album": "3. Schlosspark Open Air 2026",
+    "beschreibung": "3. Schlosspark Open Air 2026",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/260815w___schlosspark_open_air_2026.jpg",
+    "album": "3. Schlosspark Open Air 2026",
+    "beschreibung": "3. Schlosspark Open Air 2026",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/260815x___schlosspark_open_air_2026.jpg",
+    "album": "3. Schlosspark Open Air 2026",
+    "beschreibung": "3. Schlosspark Open Air 2026",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/260815y___schlosspark_open_air_2026.jpg",
+    "album": "3. Schlosspark Open Air 2026",
+    "beschreibung": "3. Schlosspark Open Air 2026",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/260815z___schlosspark_open_air_2026.jpg",
+    "album": "3. Schlosspark Open Air 2026",
+    "beschreibung": "3. Schlosspark Open Air 2026",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/260808___kunstkiosk.jpg",
+    "album": "Kunstkiosk 2026",
+    "beschreibung": "Kunstkiosk 2026",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/260808b___kunstkiosk.jpg",
+    "album": "Kunstkiosk 2026",
+    "beschreibung": "Kunstkiosk 2026",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/260808c___kunstkiosk.jpg",
+    "album": "Kunstkiosk 2026",
+    "beschreibung": "Kunstkiosk 2026",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/260711a___flowervalley.jpg",
+    "album": "Flower Valley 2026",
+    "beschreibung": "Flower Valley 2026",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/260711b___flowervalley.jpg",
+    "album": "Flower Valley 2026",
+    "beschreibung": "Flower Valley 2026",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/260711c___flowervalley.jpg",
+    "album": "Flower Valley 2026",
+    "beschreibung": "Flower Valley 2026",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/260711d___flowervalley.jpg",
+    "album": "Flower Valley 2026",
+    "beschreibung": "Flower Valley 2026",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/260711e___flowervalley.jpg",
+    "album": "Flower Valley 2026",
+    "beschreibung": "Flower Valley 2026",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/260117a___lutterbeker.jpg",
+    "album": "Lutterbeker 2026",
+    "beschreibung": "Lutterbeker 2026",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/260117b___lutterbeker.jpg",
+    "album": "Lutterbeker 2026",
+    "beschreibung": "Lutterbeker 2026",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/260117c___lutterbeker.jpg",
+    "album": "Lutterbeker 2026",
+    "beschreibung": "Lutterbeker 2026",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/260117d___lutterbeker.jpg",
+    "album": "Lutterbeker 2026",
+    "beschreibung": "Lutterbeker 2026",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/260117e___lutterbeker.jpg",
+    "album": "Lutterbeker 2026",
+    "beschreibung": "Lutterbeker 2026",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/260117f___lutterbeker.png",
+    "album": "Lutterbeker 2026",
+    "beschreibung": "Lutterbeker 2026",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/260117g___lutterbeker.jpg",
+    "album": "Lutterbeker 2026",
+    "beschreibung": "Lutterbeker 2026",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/260117h___lutterbeker.jpg",
+    "album": "Lutterbeker 2026",
+    "beschreibung": "Lutterbeker 2026",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/260117i___lutterbeker.jpg",
+    "album": "Lutterbeker 2026",
+    "beschreibung": "Lutterbeker 2026",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/260117j___lutterbeker.jpg",
+    "album": "Lutterbeker 2026",
+    "beschreibung": "Lutterbeker 2026",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/260117k___lutterbeker.jpg",
+    "album": "Lutterbeker 2026",
+    "beschreibung": "Lutterbeker 2026",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/260117l___lutterbeker.png",
+    "album": "Lutterbeker 2026",
+    "beschreibung": "Lutterbeker 2026",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/260117m___lutterbeker.jpg",
+    "album": "Lutterbeker 2026",
+    "beschreibung": "Lutterbeker 2026",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/260117n___lutterbeker.jpg",
+    "album": "Lutterbeker 2026",
+    "beschreibung": "Lutterbeker 2026",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/260117o___lutterbeker.jpg",
+    "album": "Lutterbeker 2026",
+    "beschreibung": "Lutterbeker 2026",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/260117p___lutterbeker.jpg",
+    "album": "Lutterbeker 2026",
+    "beschreibung": "Lutterbeker 2026",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/260117q___lutterbeker.jpg",
+    "album": "Lutterbeker 2026",
+    "beschreibung": "Lutterbeker 2026",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/260117r___lutterbeker.jpg",
+    "album": "Lutterbeker 2026",
+    "beschreibung": "Lutterbeker 2026",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/251209a___lebendiger_adventskalender.jpg",
+    "album": "Der Lebendige Adventskalender 2025",
+    "beschreibung": "Der Lebendige Adventskalender 2025",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/251209b___lebendiger_adventskalender.jpg",
+    "album": "Der Lebendige Adventskalender 2025",
+    "beschreibung": "Der Lebendige Adventskalender 2025",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/251209c___lebendiger_adventskalender.png",
+    "album": "Der Lebendige Adventskalender 2025",
+    "beschreibung": "Der Lebendige Adventskalender 2025",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/251209d___lebendiger_adventskalender.jpg",
+    "album": "Der Lebendige Adventskalender 2025",
+    "beschreibung": "Der Lebendige Adventskalender 2025",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/251121a___wir_k_nnen_auch_anders.jpg",
+    "album": "Wir können auch anders 2025",
+    "beschreibung": "Wir können auch anders 2025",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/251121b1___wir_k_nnen_auch_anders.jpg",
+    "album": "Wir können auch anders 2025",
+    "beschreibung": "Wir können auch anders 2025",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/251121b2___wir_k_nnen_auch_anders.jpg",
+    "album": "Wir können auch anders 2025",
+    "beschreibung": "Wir können auch anders 2025",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/250809d___misp_rk.jpg",
+    "album": "Musikfest im Schlosspark 2025",
+    "beschreibung": "Musikfest im Schlosspark 2025",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/250809a___misp_rk.jpg",
+    "album": "Musikfest im Schlosspark 2025",
+    "beschreibung": "Musikfest im Schlosspark 2025",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/250627___kiwo_secret_stage.jpg",
+    "album": "Kieler Woche 2025",
+    "beschreibung": "Kieler Woche 2025",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/250614a___kunstkiosk.jpg",
+    "album": "Kunstkiosk 2025",
+    "beschreibung": "Kunstkiosk 2025",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/250614b___kunstkiosk.jpg",
+    "album": "Kunstkiosk 2025",
+    "beschreibung": "Kunstkiosk 2025",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/250501___ditk_bandfoto_sm.jpg",
+    "album": "Bandfoto 2025",
+    "beschreibung": "Bandfoto 2025",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/241216a___lebendiger_adventskalender.jpg",
+    "album": "Der Lebendige Adventskalender 2024",
+    "beschreibung": "Der Lebendige Adventskalender 2024",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/241216b___lebendiger_adventskalender.jpg",
+    "album": "Der Lebendige Adventskalender 2024",
+    "beschreibung": "Der Lebendige Adventskalender 2024",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/241216c___lebendiger_adventskalender.jpg",
+    "album": "Der Lebendige Adventskalender 2024",
+    "beschreibung": "Der Lebendige Adventskalender 2024",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/241216d___lebendiger_adventskalender.jpg",
+    "album": "Der Lebendige Adventskalender 2024",
+    "beschreibung": "Der Lebendige Adventskalender 2024",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/241216e___lebendiger_adventskalender.jpg",
+    "album": "Der Lebendige Adventskalender 2024",
+    "beschreibung": "Der Lebendige Adventskalender 2024",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/241216f___lebendiger_adventskalender.jpg",
+    "album": "Der Lebendige Adventskalender 2024",
+    "beschreibung": "Der Lebendige Adventskalender 2024",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/241122a___waldsch_nke.jpg",
+    "album": "Waldschänke (Nov. 2024)",
+    "beschreibung": "Waldschänke (Nov. 2024)",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/241122b___waldsch_nke.jpg",
+    "album": "Waldschänke (Nov. 2024)",
+    "beschreibung": "Waldschänke (Nov. 2024)",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/241122c___waldsch_nke.jpg",
+    "album": "Waldschänke (Nov. 2024)",
+    "beschreibung": "Waldschänke (Nov. 2024)",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/241122d___waldsch_nke.jpg",
+    "album": "Waldschänke (Nov. 2024)",
+    "beschreibung": "Waldschänke (Nov. 2024)",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/241122e___waldsch_nke.jpg",
+    "album": "Waldschänke (Nov. 2024)",
+    "beschreibung": "Waldschänke (Nov. 2024)",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/241122f___waldsch_nke.jpg",
+    "album": "Waldschänke (Nov. 2024)",
+    "beschreibung": "Waldschänke (Nov. 2024)",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/240720a___probsteierhagen__musikfest_im_schlosspark.jpg",
+    "album": "Musikfest im Schlosspark 2024",
+    "beschreibung": "Musikfest im Schlosspark 2024",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/240720b___probsteierhagen__musikfest_im_schlosspark.jpg",
+    "album": "Musikfest im Schlosspark 2024",
+    "beschreibung": "Musikfest im Schlosspark 2024",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/240720c___probsteierhagen__musikfest_im_schlosspark.jpg",
+    "album": "Musikfest im Schlosspark 2024",
+    "beschreibung": "Musikfest im Schlosspark 2024",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/240720d___probsteierhagen__musikfest_im_schlosspark.jpg",
+    "album": "Musikfest im Schlosspark 2024",
+    "beschreibung": "Musikfest im Schlosspark 2024",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/240322a___waldsch_nke.jpg",
+    "album": "Waldschänke (März 2024)",
+    "beschreibung": "Waldschänke (März 2024)",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/240322b___waldsch_nke.jpg",
+    "album": "Waldschänke (März 2024)",
+    "beschreibung": "Waldschänke (März 2024)",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/240203a___runder_geburtstag.jpg",
+    "album": "Ein runder Geburtstag (Feb. 2024)",
+    "beschreibung": "Ein runder Geburtstag (Feb. 2024)",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/240203b___runder_geburtstag.jpg",
+    "album": "Ein runder Geburtstag (Feb. 2024)",
+    "beschreibung": "Ein runder Geburtstag (Feb. 2024)",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/240203c___runder_geburtstag.jpg",
+    "album": "Ein runder Geburtstag (Feb. 2024)",
+    "beschreibung": "Ein runder Geburtstag (Feb. 2024)",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/231220a_der_lebendige_adventskalender.jpg",
+    "album": "Der Lebendige Adventskalender 2023",
+    "beschreibung": "Der Lebendige Adventskalender 2023",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/231220b_der_lebendige_adventskalender.jpg",
+    "album": "Der Lebendige Adventskalender 2023",
+    "beschreibung": "Der Lebendige Adventskalender 2023",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/231028a_heimspiel___ditk_live_im_sapore.jpg",
+    "album": "Heimspiel – Live im Sapore (Okt. 2023)",
+    "beschreibung": "Heimspiel – Live im Sapore (Okt. 2023)",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/231028b_heimspiel___ditk_live_im_sapore.jpg",
+    "album": "Heimspiel – Live im Sapore (Okt. 2023)",
+    "beschreibung": "Heimspiel – Live im Sapore (Okt. 2023)",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/231028c_heimspiel___ditk_live_im_sapore.jpg",
+    "album": "Heimspiel – Live im Sapore (Okt. 2023)",
+    "beschreibung": "Heimspiel – Live im Sapore (Okt. 2023)",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/231028d_heimspiel___ditk_live_im_sapore.jpg",
+    "album": "Heimspiel – Live im Sapore (Okt. 2023)",
+    "beschreibung": "Heimspiel – Live im Sapore (Okt. 2023)",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/231028e_heimspiel___ditk_live_im_sapore.jpg",
+    "album": "Heimspiel – Live im Sapore (Okt. 2023)",
+    "beschreibung": "Heimspiel – Live im Sapore (Okt. 2023)",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/231028f_heimspiel___ditk_live_im_sapore.jpg",
+    "album": "Heimspiel – Live im Sapore (Okt. 2023)",
+    "beschreibung": "Heimspiel – Live im Sapore (Okt. 2023)",
     "groesse": "normal"
   },
   {
     "bild": "img/hero.jpg",
-    "beschreibung": "Die Band auf dem Weg durch die Dünen",
-    "groesse": "breit"
+    "album": "Bandurlaub Dänemark 2021",
+    "beschreibung": "Unterwegs in den Dünen",
+    "groesse": "normal"
   },
   {
-    "bild": "img/richard_maass_wide.jpg",
-    "beschreibung": "Richard mit grünem Bass",
+    "bild": "img/sand.jpg",
+    "album": "Bandurlaub Dänemark 2021",
+    "beschreibung": "DitK im Sand",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/anke_tiemann_wide.jpg",
+    "album": "Bandurlaub Dänemark 2021",
+    "beschreibung": "Anke mit Saxophon",
     "groesse": "normal"
   },
   {
     "bild": "img/ralf_klaudat_wide.jpg",
-    "beschreibung": "Ralf mit E-Gitarre in den Dünen",
+    "album": "Bandurlaub Dänemark 2021",
+    "beschreibung": "Ralf mit E-Gitarre",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/angela_maass_wide.jpg",
+    "album": "Bandurlaub Dänemark 2021",
+    "beschreibung": "Angela am Keyboard",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/ralf_otto_wide.jpg",
+    "album": "Bandurlaub Dänemark 2021",
+    "beschreibung": "Ralf am Schlagzeug",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/richard_maass_wide.jpg",
+    "album": "Bandurlaub Dänemark 2021",
+    "beschreibung": "Richard mit grünem Bass",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/01_titel.jpg",
+    "album": "Aus dem Archiv",
+    "beschreibung": "Drummer in the Kitchen",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/02_bootshafensommer14.jpg",
+    "album": "Aus dem Archiv",
+    "beschreibung": "Bootshafensommer 2014",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/03_ditk.jpg",
+    "album": "Aus dem Archiv",
+    "beschreibung": "Bandfoto",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/04_dk19.jpg",
+    "album": "Aus dem Archiv",
+    "beschreibung": "DK Bandurlaub",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/05_greenfields.jpg",
+    "album": "Aus dem Archiv",
+    "beschreibung": "Greenfields",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/06_brodstock_v.jpg",
+    "album": "Aus dem Archiv",
+    "beschreibung": "Abbauteam Brodstockfestival",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/07_dk19.jpg",
+    "album": "Aus dem Archiv",
+    "beschreibung": "DK Bandurlaub",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/08_buehne.jpg",
+    "album": "Aus dem Archiv",
+    "beschreibung": "Private Feier, runder Geburtstag",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/09_color.jpg",
+    "album": "Aus dem Archiv",
+    "beschreibung": "Brodstockfestival",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/10_ditk.jpg",
+    "album": "Aus dem Archiv",
+    "beschreibung": "Private Feier, runder Geburtstag",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/11_probe.jpg",
+    "album": "Aus dem Archiv",
+    "beschreibung": "alter Proberaum",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/12_greenfields3.jpg",
+    "album": "Aus dem Archiv",
+    "beschreibung": "Greenfields",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/13_ditk.jpg",
+    "album": "Aus dem Archiv",
+    "beschreibung": "Bandfoto",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/14_laboe.jpg",
+    "album": "Aus dem Archiv",
+    "beschreibung": "Bootsgig Laboe",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/15_dk19.jpg",
+    "album": "Aus dem Archiv",
+    "beschreibung": "DK Bandurlaub",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/16_dk19.jpg",
+    "album": "Aus dem Archiv",
+    "beschreibung": "DK Bandurlaub",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/17_dk19.jpg",
+    "album": "Aus dem Archiv",
+    "beschreibung": "DK Bandurlaub",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/18_dk19.jpg",
+    "album": "Aus dem Archiv",
+    "beschreibung": "DK Bandurlaub",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/19_preetz.jpg",
+    "album": "Aus dem Archiv",
+    "beschreibung": "Stall 54",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/20_ditk.jpg",
+    "album": "Aus dem Archiv",
+    "beschreibung": "Bandfoto",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/21_greenfields.jpg",
+    "album": "Aus dem Archiv",
+    "beschreibung": "Greenfields",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/22_beam.jpg",
+    "album": "Aus dem Archiv",
+    "beschreibung": "Lichtinstallation",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/23_ditk.jpg",
+    "album": "Aus dem Archiv",
+    "beschreibung": "Bandfoto",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/24_dk19.jpg",
+    "album": "Aus dem Archiv",
+    "beschreibung": "DK Bandurlaub",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/25_namen.jpg",
+    "album": "Aus dem Archiv",
+    "beschreibung": "Wir können auch anders",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/26_buehne.jpg",
+    "album": "Aus dem Archiv",
+    "beschreibung": "Stadtteilfest Wellingdorf",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/27_ditk.jpg",
+    "album": "Aus dem Archiv",
+    "beschreibung": "Bandfoto",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/28_preetz.jpg",
+    "album": "Aus dem Archiv",
+    "beschreibung": "Stall 54",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/29_dk19.jpg",
+    "album": "Aus dem Archiv",
+    "beschreibung": "DK Bandurlaub",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/30_dk19.jpg",
+    "album": "Aus dem Archiv",
+    "beschreibung": "DK Bandurlaub",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/archiv/31_laboe.jpg",
+    "album": "Aus dem Archiv",
+    "beschreibung": "Bootsgig Laboe",
     "groesse": "normal"
   }
 ]
