@@ -1,0 +1,42 @@
+[
+  {
+    "bild": "img/band.jpg",
+    "beschreibung": "Die Band vor einer Backsteinwand",
+    "groesse": "groß"
+  },
+  {
+    "bild": "img/anke_tiemann_wide.jpg",
+    "beschreibung": "Anke mit Saxophon in den Dünen",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/sand.jpg",
+    "beschreibung": "DitK im Sand",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/ralf_otto_wide.jpg",
+    "beschreibung": "Ralf am Schlagzeug",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/angela_maass_wide.jpg",
+    "beschreibung": "Angela am Keyboard",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/hero.jpg",
+    "beschreibung": "Die Band auf dem Weg durch die Dünen",
+    "groesse": "breit"
+  },
+  {
+    "bild": "img/richard_maass_wide.jpg",
+    "beschreibung": "Richard mit grünem Bass",
+    "groesse": "normal"
+  },
+  {
+    "bild": "img/ralf_klaudat_wide.jpg",
+    "beschreibung": "Ralf mit E-Gitarre in den Dünen",
+    "groesse": "normal"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Angela Maaß",
+    "instrument": "Keyboard",
+    "bild": "img/angela_maass.jpg",
+    "text": "Angela hat ursprünglich Gitarre gespielt und mit dem Keyboard angefangen, weil bei uns damals schon drei Leute Bass bzw. Gitarre gespielt haben. Sie ist mit viel Engagement und Spaß dabei und hat auch längere Zeit Klavierunterricht genommen.\n\nZusammen mit unserem Drummer Ralf Otto spielt sie außerdem bei „Wir können auch anders“."
+  },
+  {
+    "name": "Anke Tiemann",
+    "instrument": "Gesang, Saxophon & mehr",
+    "bild": "img/anke_tiemann.jpg",
+    "text": "Anke ist, einfach gesagt, sehr musikalisch! Sie spielt Gitarre, verschiedene Saxophone und Blockflöte, raschelt, klopft und schüttelt alles Mögliche im Takt und kann auch auf dem Keyboard dudeln. Vor allem aber kann sie toll singen!"
+  },
+  {
+    "name": "Ralf Klaudat",
+    "instrument": "Gitarre",
+    "bild": "img/ralf_klaudat.jpg",
+    "text": "Mehr über Ralf gibt es hier bald zu lesen."
+  },
+  {
+    "name": "Ralf Otto",
+    "instrument": "Schlagzeug",
+    "bild": "img/ralf_otto.jpg",
+    "text": "Ralf hatte als Jugendlicher mal Schlagzeugunterricht und ist erst über „Wir können auch anders“, eine Veranstaltung der Stadt Kiel für und mit ihren Angestellten, wieder auf den Geschmack gekommen.\n\nMittlerweile spielt er dort in zwei Formationen und natürlich einmal pro Woche bei DitK!"
+  },
+  {
+    "name": "Richard Maaß",
+    "instrument": "Bass",
+    "bild": "img/richard_maass.jpg",
+    "text": "Richard ist von Anfang an dabei! Er hat bei DitK mit der Gitarre angefangen und sich dann, als Frank eingestiegen ist, mit ihm am Bass abgewechselt. Inzwischen hat er sich ganz auf den Bass konzentriert."
+  }
+]

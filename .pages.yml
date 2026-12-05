@@ -1,0 +1,70 @@
+# Konfiguration für Pages CMS (https://pagescms.org)
+# Hier wird festgelegt, welche Inhalte die Band im Editor bearbeiten kann.
+
+media:
+  input: img
+  output: img
+
+content:
+  - name: news
+    label: News
+    type: file
+    path: content/news.json
+    list: true
+    fields:
+      - { name: titel, label: Überschrift, type: string, required: true }
+      - { name: datum, label: Datum, type: date, required: true }
+      - { name: text, label: Text, type: text, description: "Eine Leerzeile beginnt einen neuen Absatz." }
+      - { name: bild, label: Bild, type: image, description: "Optional. Ohne Bild erscheint ein Notensymbol." }
+      - { name: bild_text, label: "Bildbeschreibung (für Blinde & Suchmaschinen)", type: string }
+      - { name: link, label: "Link (optional)", type: string, description: "z. B. https://… oder #musik" }
+      - { name: link_text, label: "Link-Text", type: string }
+
+  - name: termine
+    label: Termine
+    type: file
+    path: content/termine.json
+    list: true
+    fields:
+      - { name: titel, label: "Was?", type: string, required: true }
+      - { name: datum, label: Datum, type: date, required: true }
+      - { name: uhrzeit, label: "Uhrzeit (z. B. 19:30)", type: string }
+      - { name: ort, label: "Wo?", type: string }
+      - { name: text, label: Beschreibung, type: text }
+
+  - name: videos
+    label: Musik & Videos
+    type: file
+    path: content/videos.json
+    list: true
+    fields:
+      - { name: titel, label: Titel, type: string, required: true }
+      - { name: youtube, label: "YouTube-Link", type: string, required: true, description: "Einfach die Adresse des Videos von YouTube hineinkopieren." }
+      - { name: info, label: "Kurzinfo (z. B. Eigener Song · Live in Laboe)", type: string }
+      - { name: text, label: Beschreibung, type: text }
+
+  - name: galerie
+    label: Galerie
+    type: file
+    path: content/galerie.json
+    list: true
+    fields:
+      - { name: bild, label: Bild, type: image, required: true }
+      - { name: beschreibung, label: Beschreibung, type: string }
+      - name: groesse
+        label: Größe in der Galerie
+        type: select
+        default: normal
+        options:
+          values: [normal, breit, groß]
+
+  - name: band
+    label: Bandmitglieder
+    type: file
+    path: content/band.json
+    list: true
+    fields:
+      - { name: name, label: Name, type: string, required: true }
+      - { name: instrument, label: Instrument, type: string }
+      - { name: bild, label: "Foto (am besten hochkant)", type: image }
+      - { name: text, label: "Über die Person", type: text }
