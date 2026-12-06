@@ -214,7 +214,7 @@
         card.appendChild(body);
         box.appendChild(card);
       });
-      showMore(box, 6, 'Ältere News anzeigen');
+      showMore(box, 9, 'Vergangenes anzeigen');
     },
 
     band(list, box) {
